@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>Nurdian — Informatics Student &amp; Aspiring Web Developer</title>
+  <meta name="description" content="Portfolio of Muhamad Nurdian Saputra, an Informatics student at Universitas Sultan Ageng Tirtayasa passionate about frontend development, UI/UX design, and building modern web experiences." />
+  <meta name="author" content="Muhamad Nurdian Saputra" />
+  <meta name="theme-color" content="#080B12" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nurdian — Informatics Student &amp; Aspiring Web Developer" />
+  <meta property="og:description" content="Building digital experiences through code. Portfolio of Muhamad Nurdian Saputra." />
+  <!-- TODO: replace with the absolute URL of the deployed site (e.g. https://<username>.github.io/<repo>/) -->
+  <meta property="og:url" content="" />
+  <!-- TODO: replace with an absolute URL to a 1200x630 social preview image -->
+  <meta property="og:image" content="assets/images/placeholders/profile.svg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nurdian — Informatics Student &amp; Aspiring Web Developer" />
+  <meta name="twitter:description" content="Building digital experiences through code." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/icons/favicon.svg" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="nav-logo" href="#hero">NURDIAN<span class="accent">.</span></a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="#hero">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link nav-link-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow reveal"><span class="pulse-dot" aria-hidden="true"></span>HELLO, WORLD! I'M</p>
+          <h1 class="hero-title reveal">
+            Muhamad Nurdian<br />Saputra<span class="accent">.</span>
+          </h1>
+          <p class="hero-headline reveal">Building Digital Experiences Through Code.</p>
+          <p class="hero-text reveal">
+            I'm an Informatics student passionate about frontend development, creative
+            problem-solving, and building modern web experiences.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#projects">Explore My Work</a>
+            <a class="btn btn-ghost" href="#contact">Let's Connect</a>
+          </div>
+
+          <div class="hero-social reveal">
+            <!-- GitHub profile is live; LinkedIn stays a labeled placeholder until a real URL exists. -->
+            <a class="social-link" href="https://github.com/muhamadputra" target="_blank" rel="noopener" aria-label="GitHub profile of Muhamad Nurdian Saputra" title="GitHub profile">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.26 5.68.41.36.78 1.05.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .3.2.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+            <a class="social-link" href="#" data-placeholder aria-label="LinkedIn profile (link coming soon)" title="LinkedIn — add your profile URL in index.html">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+          <div class="hero-portrait reveal" aria-hidden="false">
+          <div class="portrait-frame">
+            <!-- Real portrait: assets/images/profile.png (transparent-background PNG) -->
+            <img src="assets/images/profile.png"
+                 data-fallback="assets/images/placeholders/profile.svg"
+                 alt="Portrait of Muhamad Nurdian Saputra"
+                 width="247" height="307" />
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll to the About section">
+        <span class="scroll-hint-mouse" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">01 — Introduction</p>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">
+              Hello! I'm Nurdian, an Informatics student passionate about technology and web
+              development. I enjoy learning new technologies, building digital experiences, and
+              transforming ideas into functional and visually appealing websites.
+            </p>
+            <p>
+              I'm currently studying Informatics at Universitas Sultan Ageng Tirtayasa. My journey
+              in technology has introduced me to programming, web development, databases, and
+              software development.
+            </p>
+            <p>
+              I enjoy exploring how websites work, developing useful applications, and
+              continuously improving my technical skills through academic projects and independent
+              learning.
+            </p>
+          </div>
+
+          <aside class="about-side">
+            <div class="glass-card reveal">
+              <h3 class="card-title">Learning Interests</h3>
+              <ul class="interest-list">
+                <li><span class="interest-dot" aria-hidden="true"></span>Frontend Development</li>
+                <li><span class="interest-dot" aria-hidden="true"></span>Web Development</li>
+                <li><span class="interest-dot" aria-hidden="true"></span>UI/UX Design</li>
+                <li><span class="interest-dot" aria-hidden="true"></span>Programming</li>
+                <li><span class="interest-dot" aria-hidden="true"></span>Database Development</li>
+              </ul>
+            </div>
+
+            <div class="glass-card profile-card reveal">
+              <div class="profile-head">
+                <span class="profile-avatar" aria-hidden="true">N<span class="accent">.</span></span>
+                <div class="profile-id">
+                  <p class="profile-name">Muhamad Nurdian Saputra</p>
+                  <p class="profile-role">Informatics Student &middot; Aspiring Web Developer</p>
+                </div>
+              </div>
+
+              <ul class="profile-rows">
+                <li class="profile-row">
+                  <span class="profile-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+                  </span>
+                  <div class="profile-row-body">
+                    <p class="profile-row-label">University</p>
+                    <p class="profile-row-value">Universitas Sultan Ageng Tirtayasa (UNTIRTA)</p>
+                  </div>
+                </li>
+                <li class="profile-row">
+                  <span class="profile-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                  </span>
+                  <div class="profile-row-body">
+                    <p class="profile-row-label">Location</p>
+                    <p class="profile-row-value">Indonesia</p>
+                  </div>
+                </li>
+                <li class="profile-row">
+                  <span class="profile-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l3.5 7H21l-5.5 4.2L17.5 21 12 17.3 6.5 21l2-6.8L3 10h5.5L12 3Z"/></svg>
+                  </span>
+                  <div class="profile-row-body">
+                    <p class="profile-row-label">Focus Areas</p>
+                    <ul class="focus-chips">
+                      <li class="focus-chip">Frontend Development</li>
+                      <li class="focus-chip">Web Development</li>
+                      <li class="focus-chip">Programming</li>
+                      <li class="focus-chip">UI/UX</li>
+                    </ul>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">02 — Toolbox</p>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-sub">Technologies I use and study while building for the web.</p>
+        </div>
+
+        <!-- Frontend -->
+        <h3 class="skill-group-title reveal">Frontend</h3>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><path fill="#E34F26" d="M8 6h32l-2.9 33-13.1 4-13.1-4L8 6Z"/><path fill="#F16529" d="M24 9.5v31.3l10.6-3.2L37.1 9.5H24Z"/><path fill="#fff" d="m15.5 15.5h17l-.6 6.6H22l.4 4.4H31l-.7 7.1-6.3 1.8-6.3-1.8-.4-4.2h-4l.8 8.2L24 39l10.6-3.2 1.5-17.2H15.4l-.5-5.1h17.9Z"/></svg></span>
+            <span class="skill-name">HTML5</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><path fill="#1572B6" d="M8 6h32l-2.9 33-13.1 4-13.1-4L8 6Z"/><path fill="#33A9DC" d="M24 9.5v31.3l10.6-3.2L37.1 9.5H24Z"/><path fill="#fff" d="M17.6 13.5h12.8l.4 4.5H22.1l.3 3.6h8l-1 10.2-5.4 1.6-5.4-1.6-.3-3.5h-4l.6 6.7L24 36.3l6.5-2 1.4-15.8H16.9l-.5-5h13.9Z"/></svg></span>
+            <span class="skill-name">CSS3</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><rect width="48" height="48" rx="9" fill="#F7DF1E"/><path fill="#323330" d="M12.7 35.6h4.4v-8.4h6.1v-3.7h-6.1v-3.1h6.8v-3.8H12.7v19Zm17.2 0h4.4V16.6h-4.4v19Z"/></svg></span>
+            <span class="skill-name">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <h3 class="skill-group-title reveal">Backend</h3>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><ellipse cx="24" cy="12" rx="17" ry="7" fill="#777BB4"/><path fill="#777BB4" d="M7 12v6.8c0 2.4 5.8 4.4 13 4.4h8c8 0 17-2 17-5.6V12h-4v5.8c0 1.9-5.8 3.4-13 3.4H15.9C11.3 21.2 7 19.7 7 18V12Z"/><path fill="#4E5B98" d="M7 24v6.8c0 2.4 5.8 4.4 13 4.4h8c8 0 17-2 17-5.6V24h-4v5.8c0 1.9-5.8 3.4-13 3.4H15.9C11.3 33.2 7 31.7 7 30V24Z"/><text x="24" y="15.5" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">php</text></svg></span>
+            <span class="skill-name">PHP</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><path fill="#FF2D20" d="M24 4 44 14v6L11.5 38.5 7 36v-4l29-16.8V12L24 6 8 15v18l4.5 2.5L44 19v6L14.5 42.5 24 47l16-9v-6l-4.5-2.5L4 41v-1.5L24 4Z"/></svg></span>
+            <span class="skill-name">Laravel</span>
+            <span class="skill-badge">Learning</span>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <h3 class="skill-group-title reveal">Database</h3>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><path fill="#00758F" d="M24 5c9.4 0 17 2.5 17 5.6v4c0 3.1-7.6 5.6-17 5.6S7 17.7 7 14.6v-4C7 7.5 14.6 5 24 5Z"/><path fill="#00758F" d="M7 18v5c0 3.1 7.6 5.6 17 5.6s17-2.5 17-5.6v-5c0 3.1-7.6 5.6-17 5.6S7 21.1 7 18Z" opacity=".85"/><path fill="#00758F" d="M7 26.4v5c0 3.1 7.6 5.6 17 5.6s17-2.5 17-5.6v-5c0 3.1-7.6 5.6-17 5.6S7 29.5 7 26.4Z" opacity=".7"/><path fill="#F29111" d="M24 5c9.4 0 17 2.5 17 5.6v4c0 3.1-7.6 5.6-17 5.6S7 17.7 7 14.6v-4C7 7.5 14.6 5 24 5Z"/><text x="24" y="13" font-family="Inter, Arial, sans-serif" font-size="6.5" font-weight="700" fill="#fff" text-anchor="middle">MySQL</text></svg></span>
+            <span class="skill-name">MySQL</span>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <h3 class="skill-group-title reveal">Development Tools</h3>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><circle cx="14" cy="14" r="5" fill="#F05032"/><circle cx="34" cy="12" r="4" fill="#F05032"/><circle cx="36" cy="34" r="5" fill="#F05032"/><circle cx="12" cy="34" r="4" fill="#F05032"/><path stroke="#F05032" stroke-width="3" fill="none" d="M14 19v10M18 14h12M34 16v13M32 30H16"/></svg></span>
+            <span class="skill-name">Git</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.26 5.68.41.36.78 1.05.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .3.2.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></span>
+            <span class="skill-name">GitHub</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><path fill="#2C9CE8" d="M24 6 42 33H6L24 6Z"/><path fill="#fff" d="m24 15 9 14h-5.5l-3.5-5.5L20.5 29H15l9-14Z"/></svg></span>
+            <span class="skill-name">Visual Studio Code</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><circle cx="24" cy="24" r="18" fill="#FB7A24"/><path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M16 16 32 32M32 16 16 32"/></svg></span>
+            <span class="skill-name">XAMPP</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><path fill="#F24E1E" d="M17 6h6v10h-6z"/><path fill="#FF7262" d="M17 16h6v8h-6z"/><path fill="#A259FF" d="M23 16h8v8h-8z"/><path fill="#1ABCFE" d="M23 24h8v8h-8z"/><path fill="#0ACF83" d="M17 24h6v8h-6z"/></svg></span>
+            <span class="skill-name">Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">03 — Portfolio</p>
+          <h2 class="section-title">Selected Works</h2>
+          <p class="section-sub">A collection of projects I've worked on while learning and exploring web development.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 01 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <!-- Replace assets/images/findit.png with your real screenshot. -->
+              <img src="assets/images/findit.png"
+                   data-fallback="assets/images/placeholders/findit.svg"
+                   alt="Preview of the FindIt campus Lost and Found web platform"
+                   width="800" height="500" loading="lazy" />
+              <span class="project-index" aria-hidden="true">01</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">FindIt</h3>
+              <p class="project-desc">
+                A campus Lost &amp; Found platform designed to help students report, discover, and
+                recover lost belongings more efficiently.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn-small btn-ghost" href="https://github.com/Fauzan-6/Find-It" target="_blank" rel="noopener">View Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <!-- Real screenshot: assets/images/grimerack.png -->
+              <img src="assets/images/grimerack.png"
+                   data-fallback="assets/images/placeholders/grimerack.svg"
+                   alt="Preview of the GrimeRack admin dashboard interface project"
+                   width="1893" height="1054" loading="lazy" />
+              <span class="project-index" aria-hidden="true">02</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">GrimeRack Admin</h3>
+              <p class="project-desc">
+                An admin dashboard interface project focused on modern web layouts, navigation,
+                and frontend development.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <!-- TODO: replace href="#" with the real GitHub repository URL, then remove data-placeholder -->
+                <a class="btn btn-small btn-ghost" href="#" data-placeholder title="GitHub repository coming soon">View Code</a>
+                <a class="btn btn-small btn-primary" href="https://muhamadputra.github.io/website-admin-grimerack/" target="_blank" rel="noopener">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 — Coding Camp project -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <!-- Real screenshot: assets/images/life-dashboard.png (1440x900, captured from live site) -->
+              <img src="assets/images/life-dashboard.png"
+                   data-fallback="assets/images/placeholders/life-dashboard.svg"
+                   alt="Preview of the Life Dashboard productivity web application"
+                   width="1440" height="900" loading="lazy" />
+              <span class="project-index" aria-hidden="true">03</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Coding Camp Project</p>
+              <h3 class="project-title">Life Dashboard</h3>
+              <p class="project-desc">
+                A personal productivity dashboard featuring a focus timer, to-do list,
+                personalized greeting, and quick links.
+              </p>
+              <ul class="project-tags" aria-label="Main features">
+                <li>Personalized Greeting</li>
+                <li>25-Minute Focus Timer</li>
+                <li>To-Do List</li>
+                <li>Quick Links</li>
+                <li>Dark Mode</li>
+                <li>Local Browser Storage</li>
+              </ul>
+              <div class="project-actions">
+                <!-- TODO: replace href="#" with the real GitHub repository URL, then remove data-placeholder -->
+                <a class="btn btn-small btn-ghost" href="#" data-placeholder title="GitHub repository coming soon">View Code</a>
+                <a class="btn btn-small btn-primary" href="https://muhamadputra.github.io/CodingCamp-14December2026-Putra/" target="_blank" rel="noopener">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & LEARNING JOURNEY ============ -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">04 — Academic Path</p>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="education-grid">
+          <div class="education-card glass-card reveal">
+            <div class="education-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+            </div>
+            <div>
+              <h3 class="education-school">Universitas Sultan Ageng Tirtayasa</h3>
+              <p class="education-meta">Informatics &middot; University Student</p>
+              <p class="education-meta muted">Indonesia</p>
+            </div>
+          </div>
+
+          <div class="journey reveal">
+            <h3 class="journey-title card-title">Learning Journey</h3>
+            <ol class="timeline">
+              <!-- EDITABLE: add, edit, or reorder these journey entries. Keep entries undated until real dates exist. -->
+              <li class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <p class="timeline-text">Learning HTML, CSS, and JavaScript.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <p class="timeline-text">Learning PHP and MySQL.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <p class="timeline-text">Building academic web development projects.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <p class="timeline-text">Working collaboratively on the FindIt project.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <p class="timeline-text">Exploring modern frontend development.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATES ============ -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">05 — Recognition</p>
+          <h2 class="section-title">Certificates</h2>
+        </div>
+
+        <!-- EDITABLE: duplicate the certificate-card article block to add more
+             certificates. Place new images in assets/images/certificates/. -->
+        <div class="certificates-grid">
+          <article class="certificate-card reveal">
+            <div class="certificate-media">
+              <img src="assets/images/certificates/coding-camp-revou.png"
+                   alt="Intro to Software Engineering certificate issued by RevoU to Muhamad Nurdian Saputra"
+                   width="1048" height="743" loading="lazy" />
+            </div>
+            <div class="certificate-body">
+              <p class="certificate-issuer">RevoU</p>
+              <h3 class="certificate-title">Intro to Software Engineering</h3>
+              <dl class="certificate-meta">
+                <div>
+                  <dt>Participant</dt>
+                  <dd>Muhamad Nurdian Saputra</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>1-week certified online course</dd>
+                </div>
+                <div>
+                  <dt>Issued</dt>
+                  <dd>December 18, 2026</dd>
+                </div>
+                <div>
+                  <dt>Type</dt>
+                  <dd>Certificate of Attendance</dd>
+                </div>
+                <div>
+                  <dt>Credential ID</dt>
+                  <dd>CCSE-141226-01-1-00010</dd>
+                </div>
+              </dl>
+              <div class="certificate-actions">
+                <a class="btn btn-small btn-primary"
+                   href="assets/images/certificates/coding-camp-revou.png"
+                   target="_blank" rel="noopener"
+                   data-lightbox
+                   data-caption="Intro to Software Engineering — RevoU · Certificate of Attendance · CCSE-141226-01-1-00010"
+                   data-alt="Intro to Software Engineering certificate issued by RevoU to Muhamad Nurdian Saputra">View Certificate</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">06 — Get in Touch</p>
+          <h2 class="section-title">Let's Get In Touch</h2>
+          <p class="section-sub">
+            Have a project idea, collaboration opportunity, or just want to connect?
+            Feel free to reach out. I'd love to hear from you!
+          </p>
+        </div>
+
+        <div class="contact-cards reveal">
+          <a class="contact-card" href="mailto:putramuhamad163@gmail.com">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+            </span>
+            <span class="contact-card-label">Email</span>
+            <span class="contact-card-value">putramuhamad163@gmail.com</span>
+            <span class="contact-card-hint">Send me an email</span>
+          </a>
+
+          <a class="contact-card" href="https://github.com/muhamadputra" target="_blank" rel="noopener">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.26 5.68.41.36.78 1.05.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .3.2.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </span>
+            <span class="contact-card-label">GitHub</span>
+            <span class="contact-card-value">github.com/muhamadputra</span>
+            <span class="contact-card-hint">View my repositories</span>
+          </a>
+
+          <a class="contact-card" href="https://wa.me/6282122838345" target="_blank" rel="noopener">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.28-.2-.57-.34M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.16 11.9C2.16 6.45 6.6 2.02 12.05 2.02c2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.23-6.15-3.48-8.4"/></svg>
+            </span>
+            <span class="contact-card-label">WhatsApp</span>
+            <span class="contact-card-value">+62 821 2283 8345</span>
+            <span class="contact-card-hint">Message me directly</span>
+          </a>
+        </div>
+
+        <div class="contact-cta reveal">
+          <a class="btn btn-primary btn-large" href="mailto:putramuhamad163@gmail.com">Let's Work Together</a>
+          <p class="contact-note">LinkedIn coming soon &mdash; every other channel above is live.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-text">Designed &amp; Developed by Muhamad Nurdian Saputra.</p>
+
+      <div class="footer-social">
+        <!-- GitHub profile is live; LinkedIn stays a labeled placeholder until a real URL exists. -->
+        <a class="social-link" href="https://github.com/muhamadputra" target="_blank" rel="noopener" aria-label="GitHub profile of Muhamad Nurdian Saputra" title="GitHub profile">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.26 5.68.41.36.78 1.05.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .3.2.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a class="social-link" href="#" data-placeholder aria-label="LinkedIn profile (link coming soon)" title="LinkedIn — add your profile URL in index.html">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+        </a>
+      </div>
+    </div>
+    <p class="footer-copy container">&copy; <span id="year">2025</span> Muhamad Nurdian Saputra. All rights reserved.</p>
+  </footer>
+
+  <!-- ============ CERTIFICATE LIGHTBOX ============ -->
+  <div class="lightbox" id="certificate-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close certificate preview">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" src="" alt="" />
+      <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
